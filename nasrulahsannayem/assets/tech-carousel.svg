@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">Tech stack carousel</title>
+  <desc id="desc">Continuously scrolling animated tech stack badges: Linux, Kali Linux, Termux, Bash, Python, Go, Rust, C, PHP, Node.js, Docker, AWS, Google Cloud, Cloudflare, MySQL, SQLite, Git, GitHub, Nginx.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050a12"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="220" fill="url(#bg)"/>
+  <rect width="1200" height="220" fill="url(#bg)" opacity=".25"/>
+
+  <!-- Scrolling marquee group (two copies side by side for seamless loop) -->
+  <g id="marquee">
+    <g id="badge-row">
+      <!-- Badge: Linux -->
+      <g transform="translate(20 30)">
+        <rect x="0" y="0" width="132" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#FCC624" font-family="monospace" font-size="13" font-weight="bold">LINUX</text>
+        <text x="104" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Kali Linux -->
+      <g transform="translate(172 30)">
+        <rect x="0" y="0" width="158" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#00E5FF" font-family="monospace" font-size="13" font-weight="bold">KALI LINUX</text>
+        <text x="144" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Termux -->
+      <g transform="translate(350 30)">
+        <rect x="0" y="0" width="132" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#00FF9C" font-family="monospace" font-size="13" font-weight="bold">TERMUX</text>
+        <text x="104" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Bash -->
+      <g transform="translate(502 30)">
+        <rect x="0" y="0" width="112" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="bold">BASH</text>
+        <text x="84" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Python -->
+      <g transform="translate(634 30)">
+        <rect x="0" y="0" width="132" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#FFD43B" font-family="monospace" font-size="13" font-weight="bold">PYTHON</text>
+        <text x="104" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Go -->
+      <g transform="translate(786 30)">
+        <rect x="0" y="0" width="94" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#00ADD8" font-family="monospace" font-size="13" font-weight="bold">GO</text>
+        <text x="66" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Rust -->
+      <g transform="translate(900 30)">
+        <rect x="0" y="0" width="108" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="bold">RUST</text>
+        <text x="80" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: C -->
+      <g transform="translate(1028 30)">
+        <rect x="0" y="0" width="80" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#A8B9CC" font-family="monospace" font-size="13" font-weight="bold">C</text>
+        <text x="52" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: PHP -->
+      <g transform="translate(1128 30)">
+        <rect x="0" y="0" width="104" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#777BB4" font-family="monospace" font-size="13" font-weight="bold">PHP</text>
+        <text x="76" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Node.js -->
+      <g transform="translate(1252 30)">
+        <rect x="0" y="0" width="154" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#5FA04E" font-family="monospace" font-size="13" font-weight="bold">NODE.JS</text>
+        <text x="126" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Docker -->
+      <g transform="translate(1426 30)">
+        <rect x="0" y="0" width="130" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#2496ED" font-family="monospace" font-size="13" font-weight="bold">DOCKER</text>
+        <text x="102" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: AWS -->
+      <g transform="translate(1576 30)">
+        <rect x="0" y="0" width="104" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#FF9900" font-family="monospace" font-size="13" font-weight="bold">AWS</text>
+        <text x="76" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Google Cloud -->
+      <g transform="rotate(0 0 0) translate(1700 30)">
+        <rect x="0" y="0" width="170" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#4285F4" font-family="monospace" font-size="12" font-weight="bold">GOOGLE CLOUD</text>
+        <text x="156" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Cloudflare -->
+      <g transform="translate(1890 30)">
+        <rect x="0" y="0" width="144" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#F38020" font-family="monospace" font-size="13" font-weight="bold">CLOUDFLARE</text>
+        <text x="116" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: MySQL -->
+      <g transform="translate(2054 30)">
+        <rect x="0" y="0" width="126" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#4479A1" font-family="monospace" font-size="13" font-weight="bold">MYSQL</text>
+        <text x="98" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: SQLite -->
+      <g transform="translate(2200 30)">
+        <rect x="0" y="0" width="130" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#003B57" font-family="monospace" font-size="13" font-weight="bold">SQLITE</text>
+        <text x="102" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Git -->
+      <g transform="translate(2350 30)">
+        <rect x="0" y="0" width="94" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#F05032" font-family="monospace" font-size="13" font-weight="bold">GIT</text>
+        <text x="66" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: GitHub -->
+      <g transform="translate(2464 30)">
+        <rect x="0" y="0" width="130" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="bold">GITHUB</text>
+        <text x="102" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- Badge: Nginx -->
+      <g transform="translate(2614 30)">
+        <rect x="0" y="0" width="120" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#009639" font-family="monospace" font-size="13" font-weight="bold">NGINX</text>
+        <text x="92" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <!-- repeat start for seamless loop -->
+      <g transform="translate(2754 30)">
+        <rect x="0" y="0" width="132" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#FCC624" font-family="monospace" font-size="13" font-weight="bold">LINUX</text>
+        <text x="104" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <g transform="translate(2906 30)">
+        <rect x="0" y="0" width="158" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#00E5FF" font-family="monospace" font-size="13" font-weight="bold">KALI LINUX</text>
+        <text x="144" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+      <g transform="translate(3084 30)">
+        <rect x="0" y="0" width="132" height="44" rx="6" fill="#0c1b2b" stroke="#16415a" stroke-width="1.5"/>
+        <text x="14" y="28" fill="#00FF9C" font-family="monospace" font-size="13" font-weight="bold">TERMUX</text>
+        <text x="104" y="28" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">●</text>
+      </g>
+    </g>
+
+    <!-- Continuous horizontal scroll -->
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="0 0; -1554 0"
+      dur="24s"
+      repeatCount="indefinite"/>
+  </g>
+
+  <!-- Scan line across the carousel -->
+  <rect x="0" y="114" width="1200" height="2" fill="#06b6d4" opacity=".35">
+    <animate attributeName="y" values="114;30;114" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Header label -->
+  <text x="20" y="20" fill="#06b6d4" font-family="monospace" font-size="14" letter-spacing="4">TECH STACK</text>
+  <text x="20" y="42" fill="#94a3b8" font-family="monospace" font-size="10" letter-spacing="2">AUTOMATED CYBER OPERATIONS TOOLSET</text>
+
+  <!-- Fade edges -->
+  <rect x="0" y="0" width="40" height="220" fill="url(#bg)"/>
+  <rect x="1160" y="0" width="40" height="220" fill="url(#bg)"/>
+</svg>

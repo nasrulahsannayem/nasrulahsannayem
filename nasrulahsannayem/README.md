@@ -1,15 +1,14 @@
 <div align="center">
-  <img src="./assets/identity.svg"
+  <img src="./assets/identity-animated.svg"
        width="100%"
-       alt="Intro"/>
+       alt="Nasrul Ahsan Nayem — Animated cyberpunk identity banner"/>
 </div>
-
 
 ---
 
 <div align="center">
   <img src="./assets/readme.svg" width="100%" alt="NASRUL AHSAN NAYEM Cyberpunk Security Interface" />
-</div> 
+</div>
 
 <div align="center">
 
@@ -25,7 +24,6 @@
   />
 </div>
 
-
 I'm **Nasrul Ahsan Nayem** — a Full-Stack Engineer, DevOps Practitioner, and Automation Architect based in Bangladesh.
 
 > **"Real execution. Customer trust. Automation-driven systems."**
@@ -33,7 +31,6 @@ I'm **Nasrul Ahsan Nayem** — a Full-Stack Engineer, DevOps Practitioner, and A
 I build scalable digital commerce platforms, automate business operations, and deploy production-grade infrastructure. Currently driving engineering at **Bunon Fabrics** .
 
 My workbench: VPS infrastructure, e-commerce platforms, Meta Ads automation, Telegram bots, Home Assistant, and custom AI agent pipelines.
-
 
 <div align="center">
 
@@ -59,7 +56,6 @@ My workbench: VPS infrastructure, e-commerce platforms, Meta Ads automation, Tel
 
 </div>
 
-
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=nasrulahsannayem&show_icons=true&hide_border=true&bg_color=050812&title_color=00Eaff&icon_color=A855F7&text_color=DCEBFA&rank_icon=github" alt="GitHub account statistics"/>
@@ -73,11 +69,20 @@ My workbench: VPS infrastructure, e-commerce platforms, Meta Ads automation, Tel
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nasrulahsannayem&layout=compact&hide_border=true&bg_color=050812&title_color=00EAFF&text_color=DCEBFA" alt="Public repository language statistics"/>
 
+</div>
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph snake"/>
 
+</div>
+
+<div align="center">
+
+<!-- Animated tech stack carousel (pure SVG, no JS) -->
+<img src="./assets/tech-carousel.svg" width="100%" alt="Animated tech stack carousel"/>
+
+</div>
 
 <div align="center">
   <img src="./assets/directive.svg"
@@ -86,7 +91,6 @@ My workbench: VPS infrastructure, e-commerce platforms, Meta Ads automation, Tel
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2400&pause=900&color=FF0000&center=true&vCenter=true&width=800&lines=NASRUL+AHSAN+NAYEM;BUILD.+AUTOMATE.+DEPLOY.+REPEAT." alt="Animated cyber-ghost sign-off"/>
-
 
 <div align="center">
 
@@ -103,7 +107,7 @@ My workbench: VPS infrastructure, e-commerce platforms, Meta Ads automation, Tel
 
 <br/>
 
-<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
 
 <br/>
 
