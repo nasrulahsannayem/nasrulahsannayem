@@ -30,9 +30,16 @@ I'm **Nasrul Ahsan Nayem** — a Full-Stack Engineer, DevOps Practitioner, and A
 
 > **"Real execution. Customer trust. Automation-driven systems."**
 
-I build scalable digital commerce platforms, automate business operations, and deploy production-grade infrastructure. Currently driving engineering at **Bunon Fabrics** .
+I build scalable digital commerce platforms, automate business operations, and deploy production-grade infrastructure. Currently leading the open-source **Kothabunon** (কথাবুনন) ecosystem under **Bunon Fabrics**.
 
 My workbench: VPS infrastructure, e-commerce platforms, Meta Ads automation, Telegram bots, Home Assistant, and custom AI agent pipelines.
+
+### 🚀 Featured Open-Source: Kothabunon (কথাবুনন)
+Voice typing for everyone.
+- [Kothabunon Core](https://github.com/Bunon-Fabrics/kothabunon-core)
+- [Kothabunon Desktop](https://github.com/Bunon-Fabrics/kothabunon-desktop)
+- [Kothabunon Mobile](https://github.com/Bunon-Fabrics/kothabunon-mobile)
+- [Website](https://kothabunon.org)
 
 
 <div align="center">
