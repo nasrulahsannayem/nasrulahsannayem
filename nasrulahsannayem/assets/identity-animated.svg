@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Nasrul Ahsan Nayem — Cyberpunk Identity</title>
+  <desc id="desc">Animated cyberpunk profile banner with neon pulse, scan line, and glitch header for Nasrul Ahsan Nayem, Full-Stack Engineer and Automation Architect.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050a12"/>
+      <stop offset="55%" stop-color="#0a1424"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#00eaff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1b3550" stroke-width="0.7"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="420" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" rx="20" fill="url(#bg)"/>
+    <rect width="1280" height="420" rx="20" fill="url(#grid)" opacity=".5"/>
+
+    <!-- Top border accent -->
+    <rect x="0" y="0" width="1280" height="4" fill="url(#neon)" opacity=".9">
+      <animate attributeName="opacity" values=".6;1;.6" dur="2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Glitch header bar -->
+    <path d="M40 60H1240" stroke="url(#neon)" stroke-width="2" filter="url(#glow)" opacity=".9">
+      <animate attributeName="stroke-dashoffset" values="0;1200" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="40" cy="60" r="5" fill="#06b6d4" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="60" y="66" fill="#06b6d4" font-family="monospace" font-size="16" letter-spacing="6">NASRUL AHSAN NAYEM // FULL-STACK ENGINEER</text>
+    <text x="60" y="88" fill="#94a3b8" font-family="monospace" font-size="12" letter-spacing="3">AUTOMATION • DEVOPS • CYBERSECURITY • BANGLADESH</text>
+
+    <!-- Identity badge -->
+    <g transform="translate(40 140)">
+      <rect x="0" y="0" width="420" height="220" rx="16" fill="#0c1b2b" stroke="#16415a" stroke-width="2"/>
+      <rect x="0" y="0" width="6" height="220" rx="3" fill="url(#neon)"/>
+      <text x="30" y="46" fill="#06b6d4" font-family="monospace" font-size="15" font-weight="bold">PROFILE</text>
+      <text x="30" y="74" fill="#e2e8f0" font-family="monospace" font-size="20" font-weight="bold">Nasrul Ahsan Nayem</text>
+      <text x="30" y="100" fill="#94a3b8" font-family="monospace" font-size="13">Full-Stack Engineer · DevOps · Automation Architect</text>
+      <path d="M30 125H400" stroke="#16415a" stroke-width="1"/>
+      <text x="30" y="150" fill="#c084fc" font-family="monospace" font-size="13">Bunon Fabrics — Engineering</text>
+      <text x="30" y="174" fill="#94a3b8" font-family="monospace" font-size="13">VPS · E-commerce · Meta Ads · Telegram bots · Home Assistant · AI agents</text>
+      <text x="30" y="198" fill="#00eaff" font-family="monospace" font-size="12" letter-spacing="2">STATUS: <tspan fill="#10b981">BUILDING</tspan> • MODE: <tspan fill="#06b6d4">DEPLOY</tspan> • LOCATION: <tspan fill="#a855f7">BD</tspan></text>
+    </g>
+
+    <!-- Animated neon pill on right -->
+    <g transform="translate(520 150)">
+      <rect x="0" y="0" width="720" height="200" rx="14" fill="#0a1424" stroke="#243b52" stroke-width="1.5"/>
+      <rect x="0" y="0" width="720" height="200" rx="14" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".7">
+        <animate attributeName="stroke-dashoffset" values="0;1840" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="30" y="50" fill="#06b6d4" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="4">WORKBENCH</text>
+      <g font-family="monospace" font-size="15" fill="#e2e8f0">
+        <text x="30" y="80">VPS infrastructure</text>
+        <text x="30" y="108">E-commerce platforms</text>
+        <text x="30" y="136">Meta Ads automation</text>
+        <text x="30" y="164">Telegram bots · Home Assistant</text>
+        <text x="30" y="192">AI agent pipelines</text>
+      </g>
+      <!-- Pulse dot -->
+      <circle cx="690" cy="40" r="7" fill="#10b981" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;.3;1" dur="1.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Scan line across -->
+    <rect x="0" y="360" width="1280" height="2" fill="#06b6d4" opacity=".35">
+      <animate attributeName="y" values="360;60;360" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Bottom status strip -->
+    <path d="M40 378H1240" stroke="#1b4560" stroke-width="1"/>
+    <text x="50" y="400" fill="#607f98" font-family="monospace" font-size="11" letter-spacing="2">REAL EXECUTION · CUSTOMER TRUST · AUTOMATION-DRIVEN SYSTEMS</text>
+    <text x="1230" y="400" text-anchor="end" fill="#42647d" font-family="monospace" font-size="10">CYBER-IDENTITY v1.0</text>
+  </g>
+</svg>
